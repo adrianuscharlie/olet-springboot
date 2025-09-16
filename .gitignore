@@ -32,4 +32,4 @@ build/
 ### VS Code ###
 .vscode/
 
-.Identifier
+*.Zone.Identifier
