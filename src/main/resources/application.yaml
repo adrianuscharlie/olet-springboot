@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: Olet
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/myapp
+    username: myuser
+    password: mysecretpassword
